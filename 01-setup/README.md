@@ -58,9 +58,6 @@ network:
       dhcp4: false
       addresses:
         - 10.10.10.10/24
-      routes:
-        - to: default
-          via: 10.10.10.1
 ```
 - save and apply
 ```bash
