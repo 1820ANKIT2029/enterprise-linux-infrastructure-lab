@@ -1,0 +1,35 @@
+# named.conf.local
+zone "lab.ankit.home.arpa" {
+    # DC01 owns the original zone files
+    type primary;
+    file "/etc/bind/db.lab.ankit.home.arpa";
+
+    # Only DC02 can request zone transfers
+    allow-transfer {
+        10.10.10.11;
+    };
+
+    # Notify DC02 when records change
+    also-notify {
+        10.10.10.11;
+    };
+
+    # Enable DNS notifications
+    notify yes;
+};
+
+# reverse
+zone "10.10.10.in-addr.arpa" {
+    type primary;
+    file "/etc/bind/db.10.10.10";
+
+    allow-transfer {
+        10.10.10.11;
+    };
+
+    also-notify {
+        10.10.10.11;
+    };
+
+    notify yes;
+};

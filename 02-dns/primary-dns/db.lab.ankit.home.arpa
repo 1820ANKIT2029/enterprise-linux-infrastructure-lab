@@ -1,0 +1,33 @@
+$TTL 86400
+
+@ IN  SOA dc01.lab.ankit.home.arpa. admin.lab.ankit.home.arpa. (
+        2026120301
+        3600
+        1800
+        604800
+        86400
+)
+
+; Name Server
+@       IN  NS      dc01.lab.ankit.home.arpa.
+@       IN  NS      dc02.lab.ankit.home.arpa.
+
+; Primary DNS/LDAP/DHCP Server
+dc01   IN  A       10.10.10.10
+
+; Secondary  DNS Server
+dc02   IN  A       10.10.10.11
+
+; Application Server
+app01   IN  A      10.10.10.20
+
+; Storage servers
+storage01    IN  A      10.10.10.30
+storage02    IN  A      10.10.10.31
+storage03    IN  A      10.10.10.32
+
+; Client
+client01 IN A  10.10.10.100
+
+; Aliases
+www IN CNAME app01.lab.home.arpa.

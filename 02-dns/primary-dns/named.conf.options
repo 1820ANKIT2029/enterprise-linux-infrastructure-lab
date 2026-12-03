@@ -1,0 +1,46 @@
+# named.conf.options
+
+acl "trusted" {
+    localhost;
+    10.10.10.0/24;
+};
+
+options {
+    directory "/var/cache/bind";
+
+    # BIND listens on the DNS server's IP
+    listen-on port 53 {
+        trusted;
+    };
+
+    listen-on-v6 { none; };
+
+    # Only local network clients can query it
+    allow-query {
+        trusted;
+    };
+
+    # Restrict cache access
+    allow-query-cache {
+        trusted;
+    };
+
+    # Enables recursive DNS resolution
+    recursion yes;
+
+    allow-recursion {
+        localhost;
+        10.10.10.0/24;
+    };
+
+    # Sends external DNS queries to upstream resolvers
+    forwarders {
+        1.1.1.1;
+        8.8.8.8;
+    };
+
+    # Enables DNSSEC validation.
+    dnssec-validation auto;
+
+    auth-nxdomain no;
+};

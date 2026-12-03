@@ -1,0 +1,20 @@
+$TTL 3600
+
+@ IN SOA dc01.lab.ankit.home.arpa. admin.lab.ankit.home.arpa. (
+    2026120301
+    3600
+    900
+    604800
+    300
+)
+
+@ IN NS dc01.lab.ankit.home.arpa.
+@ IN NS dc02.lab.ankit.home.arpa.
+
+10 IN PTR dc01.lab.ankit.home.arpa.
+11 IN PTR dc02.lab.ankit.home.arpa.
+20 IN PTR app01.lab.ankit.home.arpa.
+30 IN PTR storage01.lab.ankit.home.arpa.
+31 IN PTR storage02.lab.ankit.home.arpa.
+32 IN PTR storage03.lab.ankit.home.arpa.
+100 IN PTR client01.lab.ankit.home.arpa.
