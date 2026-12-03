@@ -1,0 +1,22 @@
+zone "lab.ankit.home.arpa" {
+    # This server is a secondary DNS
+    type secondary;
+
+    # Local storage for transferred zone
+    file "/var/cache/bind/db.lab.ankit.home.arpa";
+
+    # Primary DNS server address
+    masters {
+        10.10.10.10;
+    };
+};
+
+zone "10.10.10.in-addr.arpa" {
+    type secondary;
+
+    file "/var/cache/bind/db.10.10.10";
+
+    masters {
+        10.10.10.10;
+    };
+};
