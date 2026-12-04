@@ -62,7 +62,8 @@ options {
 
     # BIND listens on the DNS server's IP
     listen-on port 53 {
-        trusted;
+        127.0.0.1;
+        10.10.10.10;
     };
 
     listen-on-v6 { none; };
@@ -81,8 +82,7 @@ options {
     recursion yes;
 
     allow-recursion {
-        localhost;
-        10.10.10.0/24;
+        trusted;
     };
 
     # Sends external DNS queries to upstream resolvers
@@ -93,7 +93,7 @@ options {
 
     # Enables DNSSEC validation.
     dnssec-validation auto;
-
+    
     auth-nxdomain no;
 };
 ```
@@ -205,7 +205,7 @@ $TTL 3600
 - Validate primary configuration
 ```bash
 sudo named-checkconf
-sudo named-checkzone lab.home.arpa /etc/bind/db.lab.ankit.home.arpa
+sudo named-checkzone lab.ankit.home.arpa /etc/bind/db.lab.ankit.home.arpa
 sudo named-checkzone 10.10.10.in-addr.arpa /etc/bind/db.10.10.10
 ```
 
@@ -237,7 +237,7 @@ dig @10.10.10.10 -x 10.10.10.30
 - Secondary server does not maintain manually edited copies of the zone files. It obtains them from Primary server using DNS zone transfers.
 - Configure global options 
 ```bash
-sudo nano /etc/bind/named.conf.options
+sudo vi /etc/bind/named.conf.options
 ```
 
 ```conf
@@ -283,7 +283,7 @@ options {
 
 - Configure secondary zonesx
 ```bash
-sudo nano /etc/bind/named.conf.local
+sudo vi /etc/bind/named.conf.local
 ```
 ```bash
 zone "lab.ankit.home.arpa" {
