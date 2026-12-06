@@ -86,6 +86,12 @@ sudo sshd -t
 sudo systemctl restart ssh
 ```
 
+# More
+- SSH Bastion / Jump Host
+- SSH Config Aliases
+- SSH Agent
+- SSH Port Forwarding
+
 # Reference
 - [SSH](https://en.wikipedia.org/wiki/SSH)
 - [SSH the secure shell the definitive guide](https://www.oreilly.com/library/view/ssh-the-secure/0596008953/) IMPORTANT
