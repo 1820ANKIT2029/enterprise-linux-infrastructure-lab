@@ -173,6 +173,18 @@ sudo systemctl enable kea-dhcp-ddns-server
 sudo systemctl restart kea-dhcp-ddns-server
 sudo systemctl status kea-dhcp-ddns-server --no-pager
 ```
+- add delay start
+```bash
+sudo systemctl edit kea-dhcp4-server.service
+```
+```bash
+[Service]
+ExecStartPre=/bin/sleep 15
+```
+```bash
+sudo systemctl daemon-reload
+sudo systemctl restart kea-dhcp4-server.service
+```
 
 # Reference
 - [DHCP protocol](https://www.geeksforgeeks.org/computer-networks/dynamic-host-configuration-protocol-dhcp/)
