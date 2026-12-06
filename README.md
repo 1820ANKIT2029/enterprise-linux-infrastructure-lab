@@ -113,4 +113,5 @@ Domain name: **lab.ankit.home.arpa**
 
 ## Reference
 - See the [VirtualBox Networking Manual](https://www.virtualbox.org/manual/ch06.html) for adapter details.
+- [Network in VM](https://docs.oracle.com/en/virtualization/virtualbox/7.2/user/networkingdetails.html)
 - Use `.home.arpa` for isolated local networks [IETF RFC 8375](https://datatracker.ietf.org/doc/html/rfc8375) and `.internal` for private enterprise zones [ICANN Board Resolution (July 2024)](https://www.icann.org/en/board-activities-and-meetings/materials/approved-resolutions-special-meeting-of-the-icann-board-29-07-2024-en).
