@@ -7,7 +7,7 @@
 
 
 # OpenSSH Server setup steps
-- on DC02, execute
+- on DC01, execute
 ```bash
 sudo apt update
 sudo apt install openssh-server openssh-client -y
