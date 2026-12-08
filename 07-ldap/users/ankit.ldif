@@ -1,0 +1,15 @@
+dn: uid=ankit01,ou=people,dc=lab,dc=ankit,dc=home,dc=arpa
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+uid: ankit01
+cn: Ankit Kumar
+sn: Kumar
+givenName: Ankit
+mail: ankit01@lab.ankit.home.arpa
+uidNumber: 20001
+gidNumber: 20001
+homeDirectory: /home/ankit01
+loginShell: /bin/bash
+userPassword: {SSHA}REPLACE_WITH_GENERATED_HASH

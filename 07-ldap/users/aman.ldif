@@ -1,0 +1,15 @@
+dn: uid=aman,ou=people,dc=lab,dc=ankit,dc=home,dc=arpa
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+uid: aman
+cn: Aman Kumar
+sn: Kumar
+givenName: Aman
+mail: aman@lab.ankit.home.arpa
+uidNumber: 20003
+gidNumber: 20003
+homeDirectory: /home/aman
+loginShell: /bin/bash
+userPassword: {SSHA}REPLACE_WITH_HASH
