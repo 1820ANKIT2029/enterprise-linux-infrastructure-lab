@@ -110,6 +110,8 @@ Domain name: **lab.ankit.home.arpa**
 |VM-05: ANKIT-STORAGE02|Ubuntu Server 24.04 LTS|2 GB|2 cores|25 GB|10.10.10.31|storage02.lab.ankit.home.arpa|GlusterFS node,Replicated storage, Backup repository|
 |VM-06: ANKIT-CLIENT01|Ubuntu Server 24.04 LTS|1.5 GB|2 cores|15 GB|DHCP, initially .100|client01.lab.ankit.home.arpa|DNS and DHCP testing, LDAP authentication, NFS/Samba client, SSH client, Service integration testing|
 |VM-07: ANKIT-STORAGE03|Ubuntu Server 24.04 LTS|1 GB|1 cores|25 GB|10.10.10.32|storage03.lab.ankit.home.arpa|Third GlusterFS node, Quorum and failure testing, Distributed storage redundancy|
+- note: I used 512 md of RAM, 10 GB of storage and 1 core due to my laptop limitation, but in cloud based environment, use above one.
+- note: during creating VM, I used 1 GB RAM because 512 MB VM taking too much time. Later I changed 1 GB to 512 MB. 
 
 # User and group design
 - Three Linux groups
