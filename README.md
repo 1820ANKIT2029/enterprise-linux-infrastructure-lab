@@ -111,6 +111,30 @@ Domain name: **lab.ankit.home.arpa**
 |VM-06: ANKIT-CLIENT01|Ubuntu Server 24.04 LTS|1.5 GB|2 cores|15 GB|DHCP, initially .100|client01.lab.ankit.home.arpa|DNS and DHCP testing, LDAP authentication, NFS/Samba client, SSH client, Service integration testing|
 |VM-07: ANKIT-STORAGE03|Ubuntu Server 24.04 LTS|1 GB|1 cores|25 GB|10.10.10.32|storage03.lab.ankit.home.arpa|Third GlusterFS node, Quorum and failure testing, Distributed storage redundancy|
 
+# User and group design
+- Three Linux groups
+
+| Group | GID | Department |
+| :--- | :--- | :--- |
+| `engineering` | `21001` | Engineering |
+| `hr` | `21002` | Human Resources |
+| `finance` | `21003` | Finance |
+
+- Employee accounts
+
+| Username | UID | Primary group |
+| :--- | :--- | :--- |
+| `ankit` | `20001` | `engineering` |
+| `muskan` | `20002` | `engineering` |
+| `aryan` | `20003` | `engineering` |
+| `krishna` | `20004` | `hr` |
+| `anup` | `20005` | `hr` |
+| `waquar` | `20006` | `hr` |
+| `alok` | `20007` | `finance` |
+| `ankitanand` | `20008` | `finance` |
+| `ritu` | `20009` | `finance` |
+
+
 ## Reference
 - See the [VirtualBox Networking Manual](https://www.virtualbox.org/manual/ch06.html) for adapter details.
 - [Network in VM](https://docs.oracle.com/en/virtualization/virtualbox/7.2/user/networkingdetails.html)
